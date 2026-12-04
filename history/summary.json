@@ -4,19 +4,20 @@
     "url": "https://docistra.com",
     "icon": "https://docistra.com/icon.svg",
     "slug": "website",
-    "status": "up",
-    "uptime": "99.94%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.87%",
-    "uptimeYear": "99.94%",
+    "status": "down",
+    "uptime": "99.93%",
+    "uptimeDay": "99.31%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "99.84%",
+    "uptimeYear": "99.93%",
     "time": 1265,
     "timeDay": 1130,
     "timeWeek": 1337,
-    "timeMonth": 951,
+    "timeMonth": 959,
     "timeYear": 1265,
     "dailyMinutesDown": {
-      "2026-11-24": 58
+      "2026-11-24": 58,
+      "2026-12-04": 10
     }
   },
   {
@@ -24,20 +25,21 @@
     "url": "https://docistra.com/api/health",
     "icon": "https://docistra.com/icon.svg",
     "slug": "health",
-    "status": "up",
+    "status": "down",
     "uptime": "99.93%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.90%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.88%",
     "uptimeYear": "99.93%",
     "time": 559,
     "timeDay": 375,
     "timeWeek": 433,
-    "timeMonth": 535,
+    "timeMonth": 528,
     "timeYear": 559,
     "dailyMinutesDown": {
       "2026-11-17": 25,
-      "2026-11-16": 21
+      "2026-11-16": 21,
+      "2026-12-04": 5
     }
   },
   {
@@ -45,18 +47,20 @@
     "url": "https://app.docistra.com/api/health/live",
     "icon": "https://docistra.com/icon.svg",
     "slug": "app",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.88%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 299,
-    "timeDay": 368,
-    "timeWeek": 432,
-    "timeMonth": 318,
-    "timeYear": 299,
-    "dailyMinutesDown": {}
+    "time": 368,
+    "timeDay": 1568,
+    "timeWeek": 724,
+    "timeMonth": 399,
+    "timeYear": 368,
+    "dailyMinutesDown": {
+      "2026-12-04": 2
+    }
   },
   {
     "name": "Automations API",
@@ -72,7 +76,7 @@
     "time": 981,
     "timeDay": 113,
     "timeWeek": 152,
-    "timeMonth": 148,
+    "timeMonth": 146,
     "timeYear": 981,
     "dailyMinutesDown": {}
   },
@@ -81,18 +85,20 @@
     "url": "https://sms.docistra.com/api/v1/auth/who-am-i",
     "icon": "https://docistra.com/icon.svg",
     "slug": "sms-gateway",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 295,
     "timeDay": 362,
     "timeWeek": 427,
-    "timeMonth": 296,
+    "timeMonth": 299,
     "timeYear": 295,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-04": 0
+    }
   },
   {
     "name": "Help Center",
