@@ -1,7 +1,7 @@
 url: https://app.docistra.com/api/health/live
-status: up
-code: 200
-responseTime: 368
-lastUpdated: 2026-12-04T01:11:05.055Z
+status: down
+code: 502
+responseTime: 2767
+lastUpdated: 2026-12-04T23:41:28.211Z
 startTime: 2026-11-02T17:13:31.018Z
 generator: Upptime <https://github.com/upptime/upptime>
