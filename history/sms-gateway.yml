@@ -1,7 +1,7 @@
 url: https://sms.docistra.com/api/v1/auth/who-am-i
 status: up
 code: 401
-responseTime: 382
-lastUpdated: 2026-12-09T23:57:26.505Z
+responseTime: 406
+lastUpdated: 2026-12-11T00:04:23.768Z
 startTime: 2026-11-02T17:38:39.279Z
 generator: Upptime <https://github.com/upptime/upptime>
